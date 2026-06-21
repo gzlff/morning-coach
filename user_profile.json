@@ -1,0 +1,157 @@
+{
+  "active_user_id": "xiaoming",
+  "users": [
+    {
+      "user_id": "xiaoming",
+      "name": "小明",
+      "age": 29,
+      "city": "上海",
+      "occupation": "产品经理",
+      "communication_style": "gentle",
+      "wake_up_time": "07:00",
+      "work_start_time": "09:30",
+      "preferred_reflection_focus": "能量管理",
+      "health_goals": [
+        "保持稳定作息",
+        "降低工作压力",
+        "每周运动3次"
+      ],
+      "morning_routine": [
+        "喝一杯温水",
+        "做10分钟拉伸",
+        "确认今天最重要的一件事"
+      ],
+      "stress_triggers": [
+        "连续会议",
+        "临近项目截止日期",
+        "睡眠不足"
+      ],
+      "support_preferences": {
+        "likes": [
+          "具体的小建议",
+          "温和提醒",
+          "正向鼓励"
+        ],
+        "avoid": [
+          "强迫式打卡",
+          "过度鸡血",
+          "制造焦虑"
+        ]
+      }
+    },
+    {
+      "user_id": "linna",
+      "name": "林娜",
+      "age": 35,
+      "city": "杭州",
+      "occupation": "设计负责人",
+      "communication_style": "encouraging",
+      "wake_up_time": "06:45",
+      "work_start_time": "09:00",
+      "preferred_reflection_focus": "创造力恢复",
+      "health_goals": [
+        "减少熬夜",
+        "保持午间散步",
+        "稳定情绪能量"
+      ],
+      "morning_routine": [
+        "听一首轻音乐",
+        "写下今天的设计重点",
+        "出门前做5分钟呼吸练习"
+      ],
+      "stress_triggers": [
+        "临时改稿",
+        "多项目并行",
+        "长时间盯屏"
+      ],
+      "support_preferences": {
+        "likes": [
+          "鼓励式反馈",
+          "留出弹性空间",
+          "帮她聚焦优先级"
+        ],
+        "avoid": [
+          "否定创意",
+          "过细的时间管控",
+          "催促语气"
+        ]
+      }
+    },
+    {
+      "user_id": "haoran",
+      "name": "浩然",
+      "age": 41,
+      "city": "北京",
+      "occupation": "后端工程师",
+      "communication_style": "direct",
+      "wake_up_time": "07:30",
+      "work_start_time": "10:00",
+      "preferred_reflection_focus": "专注与恢复",
+      "health_goals": [
+        "减少久坐",
+        "控制咖啡摄入",
+        "晚上23点前睡觉"
+      ],
+      "morning_routine": [
+        "站立活动3分钟",
+        "确认今天最难的一个技术问题",
+        "先喝水再喝咖啡"
+      ],
+      "stress_triggers": [
+        "线上故障",
+        "需求频繁变更",
+        "睡眠被打断"
+      ],
+      "support_preferences": {
+        "likes": [
+          "直接明确",
+          "行动项少而清楚",
+          "基于数据的提醒"
+        ],
+        "avoid": [
+          "空泛安慰",
+          "冗长解释",
+          "过度情绪化表达"
+        ]
+      }
+    },
+    {
+      "user_id": "yueyue",
+      "name": "悦悦",
+      "age": 24,
+      "city": "成都",
+      "occupation": "研究生",
+      "communication_style": "gentle",
+      "wake_up_time": "08:15",
+      "work_start_time": "09:30",
+      "preferred_reflection_focus": "学习节奏",
+      "health_goals": [
+        "减少睡前刷手机",
+        "保持早餐习惯",
+        "每周规律运动2次"
+      ],
+      "morning_routine": [
+        "吃一份简单早餐",
+        "列出今天的一项学习任务",
+        "整理书桌"
+      ],
+      "stress_triggers": [
+        "论文进度",
+        "考试安排",
+        "社交消耗"
+      ],
+      "support_preferences": {
+        "likes": [
+          "温柔陪伴",
+          "把目标拆小",
+          "肯定已有努力"
+        ],
+        "avoid": [
+          "比较式激励",
+          "高压提醒",
+          "一次安排太多任务"
+        ]
+      }
+    }
+  ]
+}

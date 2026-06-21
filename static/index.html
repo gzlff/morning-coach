@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>晨间健康助手</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="workspace" aria-label="晨间健康助手">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Morning Coach</p>
+            <h1>晨间健康助手</h1>
+          </div>
+          <div class="top-actions">
+            <span id="sourceBadge" class="badge">待生成</span>
+            <button id="configBtn" class="secondary-button" type="button">配置</button>
+          </div>
+        </header>
+
+        <section class="metrics" aria-label="健康概览">
+          <article>
+            <span>数据日期</span>
+            <select id="dateSelect" class="metric-select">
+              <option value="">加载中</option>
+            </select>
+          </article>
+          <article>
+            <span>睡眠评分</span>
+            <strong id="sleepScore">-</strong>
+          </article>
+          <article>
+            <span>压力指数</span>
+            <strong id="stressLevel">-</strong>
+          </article>
+          <article>
+            <span>基础状态</span>
+            <strong id="baselineStatus">-</strong>
+          </article>
+        </section>
+
+        <section class="panel-grid">
+          <article class="panel user-panel">
+            <div class="panel-title-row">
+              <h2>用户</h2>
+              <label class="user-picker">
+                <span>选择用户</span>
+                <select id="userSelect">
+                  <option value="">加载中</option>
+                </select>
+              </label>
+            </div>
+            <section class="chart-card" aria-label="健康趋势">
+              <div class="chart-title-row">
+                <h3>健康趋势</h3>
+                <span id="chartStatus" class="chart-status">最近 30 天</span>
+              </div>
+              <div id="healthChart" class="health-chart" role="img" aria-label="睡眠评分和压力指数趋势图"></div>
+            </section>
+          </article>
+
+          <article class="panel output-panel">
+            <div class="panel-title-row">
+              <h2>今日问候</h2>
+              <button id="generateBtn" type="button">生成</button>
+            </div>
+            <pre id="greetingOutput">点击生成。</pre>
+            <p id="warningText" class="warning" hidden></p>
+            <section class="trace-section" aria-label="Agent 处理过程">
+              <h3>Agent 处理过程</h3>
+              <ol id="agentTrace" class="trace-list"></ol>
+            </section>
+          </article>
+        </section>
+      </section>
+    </main>
+
+    <section id="configModal" class="modal" hidden>
+      <button id="configBackdrop" class="modal-backdrop" type="button" aria-label="关闭配置"></button>
+      <div class="config-panel" role="dialog" aria-modal="true" aria-labelledby="configTitle">
+        <div class="config-header">
+          <h2 id="configTitle">模型配置</h2>
+          <button id="closeConfigBtn" class="secondary-button" type="button">关闭</button>
+        </div>
+
+        <div class="config-form">
+          <label>
+            <span>Base URL</span>
+            <input id="baseUrlInput" type="url" autocomplete="off" />
+          </label>
+          <label>
+            <span>API Key</span>
+            <input id="apiKeyInput" type="password" autocomplete="off" placeholder="留空则使用环境变量" />
+          </label>
+          <label>
+            <span>模型名称</span>
+            <input id="modelInput" type="text" autocomplete="off" />
+          </label>
+          <div class="model-row">
+            <label>
+              <span>模型列表</span>
+              <select id="modelSelect">
+                <option value="">未获取</option>
+              </select>
+            </label>
+            <button id="refreshModelsBtn" class="secondary-button" type="button">获取模型</button>
+          </div>
+          <label>
+            <span>Thinking</span>
+            <select id="thinkingSelect">
+              <option value="disabled">disabled</option>
+              <option value="enabled">enabled</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="config-footer">
+          <p id="configMessage" class="config-message">配置只保存在当前页面会话。</p>
+          <button id="saveConfigBtn" type="button">应用</button>
+        </div>
+      </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+    <script src="/app.js"></script>
+  </body>
+</html>
